@@ -174,7 +174,7 @@ nav a:hover {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center;
+  object-position: 68% center;
   background: #e9e3d7;
   box-shadow: 0 22px 55px rgba(30, 43, 34, .12);
 }
@@ -276,7 +276,65 @@ nav a:hover {
 
 .reflection {
   background: var(--cream);
-  text-align: center;
+}
+
+.reflection-grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(260px, .75fr) minmax(360px, 1.25fr);
+  align-items: center;
+  gap: 8%;
+}
+
+.reflection-content h2 {
+  margin: 0 0 22px;
+  margin-left: 0;
+}
+
+.reflection-content > p:not(.eyebrow) {
+  max-width: 520px;
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.reflection-photo {
+  position: relative;
+  margin: 0;
+}
+
+.reflection-photo::before {
+  position: absolute;
+  z-index: 0;
+  right: -16px;
+  bottom: -16px;
+  width: 48%;
+  height: 48%;
+  border: 1px solid var(--gold);
+  content: '';
+}
+
+.reflection-photo img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: 68% center;
+  box-shadow: 0 22px 55px rgba(30, 43, 34, .12);
+}
+
+.reflection-photo figcaption {
+  position: relative;
+  z-index: 1;
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-align: right;
+  text-transform: uppercase;
 }
 
 .contact {
@@ -349,6 +407,15 @@ footer p {
     grid-template-columns: 1fr;
     gap: 14px;
     margin-top: 35px;
+  }
+
+  .reflection-grid {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .reflection-photo {
+    width: 92%;
   }
 
   .card {
