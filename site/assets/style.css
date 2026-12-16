@@ -848,3 +848,169 @@ footer p {
     font-size: 6px;
   }
 }
+
+
+/* Mahmoud Harmoush identity system — logo-led green, copper and ivory */
+:root {
+  --cream: #fbf8ef;
+  --paper: #fffdf7;
+  --green: #263f20;
+  --green-light: #354f2a;
+  --gold: #b8753f;
+  --ink: #292b25;
+  --muted: #707268;
+  --line: #e8e1d4;
+}
+
+.site-header {
+  min-height: 112px;
+  padding: 12px 6%;
+  background: var(--cream);
+  border-bottom: 1px solid rgba(38, 63, 32, .14);
+}
+
+.site-header .brand,
+footer .brand {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 auto;
+  line-height: 0;
+}
+
+.site-header .brand img {
+  display: block;
+  width: min(360px, 30vw);
+  height: auto;
+}
+
+.site-header nav {
+  gap: clamp(14px, 2vw, 30px);
+}
+
+.site-header nav a {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.site-header nav a:hover,
+.contact a:hover {
+  color: var(--gold);
+}
+
+.eyebrow,
+.card-number,
+.booking-step-number {
+  color: var(--gold);
+}
+
+.hero h1,
+.section h2,
+.card h3,
+.booking-step h3,
+.booking-calendar-header strong {
+  color: var(--green);
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.primary-link {
+  background: var(--green);
+}
+
+.primary-link:hover {
+  background: var(--green-light);
+}
+
+.primary-link span {
+  color: #e7bd91;
+}
+
+.services {
+  background: var(--green);
+}
+
+.services .eyebrow,
+.services .card-number {
+  color: #e8bd91;
+}
+
+.services .card {
+  border-color: rgba(255,255,255,.2);
+  background: rgba(255,255,255,.045);
+}
+
+.services .card:hover {
+  background: rgba(255,255,255,.1);
+}
+
+.services .card h3 {
+  color: #fffdf7;
+}
+
+.services .card p {
+  color: rgba(255,253,247,.78);
+}
+
+.booking-step,
+.contact {
+  border-color: var(--line);
+}
+
+.booking-step h3,
+.booking-calendar-header strong,
+.booking-service-content strong,
+.booking-selected-summary strong,
+.booking-form label > span {
+  color: var(--green);
+}
+
+.booking-service.is-selected,
+.booking-time:hover,
+.booking-time.is-selected {
+  border-color: var(--green);
+  background: var(--green);
+}
+
+.booking-form input:focus,
+.booking-form textarea:focus {
+  border-color: var(--gold);
+}
+
+footer {
+  background: var(--cream);
+  border-top-color: var(--line);
+}
+
+footer .brand img {
+  display: block;
+  width: min(300px, 28vw);
+  height: auto;
+}
+
+footer p {
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    align-items: center;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 6%;
+  }
+
+  .site-header .brand img {
+    width: min(330px, 78vw);
+  }
+
+  .site-header nav {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  footer .brand img {
+    width: min(280px, 78vw);
+  }
+}
