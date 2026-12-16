@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Mahmoud Harmoush</title>
+  <desc id="desc">Mahmoud Harmoush - Consultation, Training, Speaking</desc>
+  <rect width="1800" height="520" fill="#fbf8ef"/>
+  <g fill="#263f20">
+    <text x="78" y="355" font-family="Georgia, 'Times New Roman', serif" font-size="310" letter-spacing="-24">M</text>
+    <text x="320" y="355" font-family="Georgia, 'Times New Roman', serif" font-size="310" letter-spacing="-20">H</text>
+  </g>
+  <path d="M118 445 C290 235 505 235 665 445" fill="none" stroke="#b8753f" stroke-width="18" stroke-linecap="round"/>
+  <path d="M620 115 V445" fill="none" stroke="#b8753f" stroke-width="8"/>
+  <text x="690" y="290" fill="#263f20" font-family="Georgia, 'Times New Roman', serif" font-size="126" font-weight="600">Mahmoud Harmoush</text>
+  <g fill="#354f2a" font-family="'Trebuchet MS', Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="15">
+    <text x="690" y="400">CONSULTATION</text>
+  </g>
+  <circle cx="1035" cy="386" r="16" fill="#b8753f"/>
+  <g fill="#354f2a" font-family="'Trebuchet MS', Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="15">
+    <text x="1090" y="400">TRAINING</text>
+  </g>
+  <circle cx="1370" cy="386" r="16" fill="#b8753f"/>
+  <g fill="#354f2a" font-family="'Trebuchet MS', Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="15">
+    <text x="1425" y="400">SPEAKING</text>
+  </g>
+</svg>

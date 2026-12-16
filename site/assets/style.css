@@ -1,14 +1,14 @@
 ﻿@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
 
 :root {
-  --cream: #f7f5ef;
-  --paper: #fffefa;
-  --green: #183d32;
-  --green-light: #285647;
-  --gold: #b99a60;
-  --ink: #202923;
-  --muted: #747a72;
-  --line: #e6e2d8;
+  --cream: #fbf8ef;
+  --paper: #fffdf7;
+  --green: #263f20;
+  --green-light: #354f2a;
+  --gold: #b8753f;
+  --ink: #292b25;
+  --muted: #707268;
+  --line: #e8e1d4;
 }
 
 * {
